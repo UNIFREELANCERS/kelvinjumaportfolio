@@ -332,13 +332,12 @@ export const selectedProjects: PortfolioProject[] = [
   },
   {
     title: "Maisha Foundation",
-    image: "/assets/projects/maisha-foundation-desktop-home.jpg",
+    image: "/assets/projects/maisha-foundation-desktop-home.png",
     description: "A nonprofit website demonstration focused on dignity, care, and opportunity for women, mothers, and young people.",
     categories: ["Websites", "Business & Organisations"],
     href: "https://foundationmaishafreedemo.netlify.app/",
     screenshots: [
-      { src: "/assets/projects/maisha-foundation-desktop-home.jpg", alt: "Maisha Foundation homepage on desktop" },
-      { src: "/assets/projects/maisha-foundation-mobile-home.jpg", alt: "Maisha Foundation homepage on mobile" },
+      { src: "/assets/projects/maisha-foundation-desktop-home.png", alt: "Maisha Foundation homepage" },
     ],
   },
   {
