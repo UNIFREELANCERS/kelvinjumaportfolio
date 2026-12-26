@@ -230,7 +230,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-8 w-full">
             <div className="flex flex-col">
               <CustomeText
-                title="100+"
+                title="200+"
                 className="text-[32px] sm:text-[36px] font-medium text-[#1D2939]"
               />
               <CustomeText

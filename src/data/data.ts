@@ -108,7 +108,7 @@ export const iconAndText: IconAndText[] = [
   },
   {
     icon: Award,
-    name: "100+ Websites Worked On",
+    name: "200+ Websites Worked On",
   },
   {
     icon: ShieldCheck,
