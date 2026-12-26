@@ -182,7 +182,7 @@ export default function Home() {
       </div>
 
       {/* Hire Me */}
-      <div id="about" className="w-full flex flex-col lg:flex-row items-center justify-between px-6 lg:px-[71px] py-20 lg:py-[122px] bg-[#F2F4F7] rounded-[32px] lg:rounded-[50px] gap-12 lg:gap-[96px] scroll-mt-24">
+      <div id="about" className="w-full flex flex-col lg:flex-row items-center lg:items-start justify-between px-6 lg:px-[71px] py-20 lg:py-[122px] bg-[#F2F4F7] rounded-[32px] lg:rounded-[50px] gap-12 lg:gap-[96px] scroll-mt-24">
         <div className="relative w-full max-w-[500px] aspect-square group mx-auto lg:mx-0">
           <Image
             src={whyImage}
@@ -201,7 +201,7 @@ export default function Home() {
         </div>
 
         <div className="w-full max-w-xl flex flex-col items-start gap-8">
-          <div className="flex flex-wrap text-4xl sm:text-5xl lg:text-6xl font-semibold gap-2">
+          <div className="flex flex-wrap items-baseline text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.05] gap-x-2 gap-y-1">
             <CustomeText title="Why" className="text-[#344054]" />
             <CustomeText title="Hire me" className="text-[#FD853A]" />
             <CustomeText title="?" className="text-[#344054]" />
