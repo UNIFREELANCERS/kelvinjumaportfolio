@@ -300,16 +300,6 @@ export const selectedProjects: PortfolioProject[] = [
     ],
   },
   {
-    title: "Kejani Africa",
-    image: "/assets/projects/kejani-africa-browse.png",
-    description: "A property and accommodation platform. Its supplied live domain could not be reached during verification.",
-    categories: ["Web Applications"],
-    screenshots: [
-      { src: "/assets/projects/kejani-africa-browse.png", alt: "Kejani Africa accommodation browsing page" },
-      { src: "/assets/projects/kejani-africa-admin.png", alt: "Kejani Africa administration dashboard" },
-    ],
-  },
-  {
     title: "Ballers Lane",
     image: "/assets/projects/ballers-lane-home.png",
     description: "A competitive football platform with match creation, escrow-based match funds, result verification, and payouts.",
