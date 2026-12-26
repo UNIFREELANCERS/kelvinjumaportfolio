@@ -211,14 +211,6 @@ export const blogs: Blog[] = [
     href: "https://foundationmaishafreedemo.netlify.app/",
   },
   {
-    image: "/assets/projects/huit-fambo-desktop-home.jpg",
-    button: "Visit Project",
-    name: "Huit Fambo Organisation",
-    date: "Organisation",
-    title: "A website presenting youth empowerment through dance, mentorship, and environmental initiatives.",
-    href: "https://huitfamboorg.netlify.app/",
-  },
-  {
     image: "/assets/projects/nane-dance-hub-desktop-home.jpg",
     button: "Visit Project",
     name: "Nane Dance Hub",
