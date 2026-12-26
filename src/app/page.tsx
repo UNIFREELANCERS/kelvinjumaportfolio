@@ -208,7 +208,7 @@ export default function Home() {
           </div>
 
           <p className="text-[#98A2B3] text-base sm:text-lg lg:text-xl leading-relaxed max-w-md">
-            I’m a Nairobi-based full-stack web developer and digital professional with 4+ years of experience and 100+ websites worked on. I build websites, web applications, and digital systems that solve practical problems. I’m pursuing a BA in Psychology (Year 3) at Chuka University and lead UNI Freelancers Africa, supporting youth digital skills and economic opportunities. I also serve as Chairperson and Lead Choreographer of Chuka University Dancers.
+            I&apos;m a Nairobi-based Full-Stack Developer, Graphic and Product Designer, Data Engineer, and AI Evaluator with over 4 years of professional experience and 200+ websites and digital projects delivered. I build scalable websites, web applications, and intelligent digital solutions that combine functionality, performance, and thoughtful design. My work spans frontend and backend development, database architecture, API integrations, UI/UX and visual design, and AI-powered workflows. I leverage modern development technologies and AI tools to turn ideas into practical, high-quality digital products. Beyond technology, I&apos;m the Founder and Team Lead of UNI Freelancers Africa, an initiative creating pathways from skills to opportunity through digital empowerment, practical training, and access to economic opportunities.
           </p>
 
           <div className="max-w-md">
