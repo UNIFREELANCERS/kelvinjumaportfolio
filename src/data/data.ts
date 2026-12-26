@@ -238,6 +238,43 @@ export const projectCategories = [
 
 export const selectedProjects: PortfolioProject[] = [
   {
+    title: "Waymark Transport & Logistics",
+    image: "/assets/projects/portfolio/waymark/01.png",
+    description: "A transport and logistics company website showcasing freight services, fleet, and business contact options.",
+    categories: ["Websites", "Business & Organisations"],
+    href: "https://waymarktrasportandlogisticscompany.vercel.app/",
+    screenshots: [
+      { src: "/assets/projects/portfolio/waymark/01.png", alt: "Waymark Transport and Logistics homepage" },
+      { src: "/assets/projects/portfolio/waymark/02.png", alt: "Waymark Transport and Logistics page screenshot 2" },
+      { src: "/assets/projects/portfolio/waymark/03.png", alt: "Waymark Transport and Logistics page screenshot 3" },
+    ],
+  },
+  {
+    title: "Artelia Construction",
+    image: "/assets/projects/portfolio/artelia/01.png",
+    description: "A construction company website presenting its vision, expertise, and project enquiry options.",
+    categories: ["Websites", "Business & Organisations"],
+    href: "https://atelierconstructionsite.vercel.app/",
+    screenshots: [
+      { src: "/assets/projects/portfolio/artelia/01.png", alt: "Artelia Construction homepage" },
+      { src: "/assets/projects/portfolio/artelia/02.png", alt: "Artelia Construction page screenshot 2" },
+      { src: "/assets/projects/portfolio/artelia/03.png", alt: "Artelia Construction page screenshot 3" },
+      { src: "/assets/projects/portfolio/artelia/04.png", alt: "Artelia Construction page screenshot 4" },
+    ],
+  },
+  {
+    title: "Maydo Kenya",
+    image: "/assets/projects/portfolio/maydo/01.png",
+    description: "An online electronics and accessories store with product browsing, accounts, wishlists, and shopping cart.",
+    categories: ["Web Applications", "Business & Organisations"],
+    href: "https://maydokenya.vercel.app/",
+    screenshots: [
+      { src: "/assets/projects/portfolio/maydo/01.png", alt: "Maydo Kenya online store homepage" },
+      { src: "/assets/projects/portfolio/maydo/02.png", alt: "Maydo Kenya page screenshot 2" },
+      { src: "/assets/projects/portfolio/maydo/03.png", alt: "Maydo Kenya page screenshot 3" },
+    ],
+  },
+  {
     title: "UNI Freelancers Africa",
     image: "/assets/projects/portfolio/uni-freelancers-africa/01.webp",
     description: "An initiative connecting young people with digital skills, practical work, and economic opportunities.",
@@ -411,10 +448,9 @@ export const portfolioData: PortfolioItem[] = selectedProjects.map((project) => 
 export const reviews: Review[] = [];
 
 export const cardData: CardData[] = [
-  { title: "Website Development", imageSrc: "/Rectangle 7.svg" },
-  { title: "Full-Stack Web Development", imageSrc: "/Rectangle 7.svg" },
-  { title: "Database-Driven Applications", imageSrc: "/Rectangle 7.svg" },
-  { title: "API Integration", imageSrc: "/Rectangle 7.svg" },
-  { title: "Payment Integration", imageSrc: "/Rectangle 7.svg" },
-  { title: "Website Maintenance", imageSrc: "/Rectangle 7.svg" },
+  { title: "Full-Stack Web Development", imageSrc: "/assets/services/fullstack.png" },
+  { title: "Database-Driven Applications", imageSrc: "/assets/services/data.png" },
+  { title: "API Integration", imageSrc: "/assets/services/api.png" },
+  { title: "Payment Integration", imageSrc: "/assets/services/payments.png" },
+  { title: "Website Maintenance", imageSrc: "/assets/services/maintainance.png" },
 ];

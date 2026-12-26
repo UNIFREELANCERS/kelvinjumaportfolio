@@ -25,7 +25,7 @@ export default function ServicesCard({ title, imageSrc, priority = false }: Hove
         alt={title}
         width={416}
         height={307}
-        className="object-cover z-20 w-full h-[300px] md:max-h-[360px] lg:max-h-[416px] rounded-[35px]"
+        className="object-contain z-20 w-full h-[300px] md:max-h-[360px] lg:max-h-[416px] rounded-[35px]"
         priority={priority}
       />
     </div>
