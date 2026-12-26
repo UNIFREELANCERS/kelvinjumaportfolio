@@ -64,14 +64,6 @@ const PortfolioCard: React.FC<PortfolioCardProps> = ({ image, title, href, desc,
           )}
         </div>
 
-        {/* Title */}
-        <h2 className="px-3 pb-2 md:px-4 md:pb-4 font-bold 
-          text-[24px] sm:text-[28px] lg:text-[54px] xl:text-[70px]
-          text-[#FFFAF5] leading-[1]"
-        >
-          {title}
-        </h2>
-
         {/* Hover Description */}
         <div className="absolute bottom-0 left-0 right-0 
           w-[92%] mx-auto mb-3 md:mb-4 
