@@ -188,7 +188,7 @@ export default function Home() {
             src={whyImage}
             alt="Kelvin working at his desk"
             fill
-            className="object-cover z-10 transition-all duration-300 ease-in-out group-hover:translate-y-3"
+            className="object-cover object-top z-10 transition-all duration-300 ease-in-out group-hover:translate-y-3"
             priority
           />
 
@@ -196,7 +196,7 @@ export default function Home() {
             src={whyImage}
             alt=""
             fill
-            className="object-cover absolute -translate-y-[15px] transition-all duration-300 ease-in-out opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-110"
+            className="object-cover object-top absolute -translate-y-[15px] transition-all duration-300 ease-in-out opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-110"
           />
         </div>
 
