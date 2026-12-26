@@ -195,14 +195,6 @@ export const aiEvaluationExperience: string[] = [
 
 export const blogs: Blog[] = [
   {
-    image: "/assets/projects/uni-freelancers-desktop-home.jpg",
-    button: "Visit Project",
-    name: "UNI Freelancers Africa",
-    date: "Organisation",
-    title: "A digital skills and economic opportunities platform for young people.",
-    href: "https://unifreelancersafrica.org/",
-  },
-  {
     image: "/assets/projects/manu-desktop-home.jpg",
     button: "Visit Project",
     name: "Mathematics Association of Nairobi University",
@@ -211,36 +203,12 @@ export const blogs: Blog[] = [
     href: "https://manuonbi.org/",
   },
   {
-    image: "/assets/projects/ballers-lane-desktop-home.jpg",
-    button: "Visit Project",
-    name: "Ballers Lane",
-    date: "Web Application",
-    title: "A competitive football platform with match creation, escrow-based funds, verification, and payouts.",
-    href: "https://ballerslane.online/",
-  },
-  {
     image: "/assets/projects/maisha-foundation-desktop-home.png",
     button: "Visit Project",
     name: "Maisha Foundation",
     date: "Website",
     title: "A nonprofit website focused on dignity, care, and opportunity for women and young people.",
     href: "https://foundationmaishafreedemo.netlify.app/",
-  },
-  {
-    image: "/assets/projects/cheza-cheza-dress-to-educate-desktop-home.jpg",
-    button: "Visit Project",
-    name: "ChezaCheza Dress to Educate",
-    date: "Web Application",
-    title: "A merchandise and donation platform supporting children's education and dance programming.",
-    href: "https://chezachezadresstoeducate.netlify.app/",
-  },
-  {
-    image: "/assets/projects/cheza-cheza-all-stars-desktop-home.jpg",
-    button: "Visit Project",
-    name: "ChezaCheza All Stars Auditions 2026",
-    date: "Registration",
-    title: "An audition information and registration website for the ChezaCheza All Stars Academy.",
-    href: "https://chezachezaallstarsaudition2026.netlify.app/",
   },
   {
     image: "/assets/projects/huit-fambo-desktop-home.jpg",
@@ -265,14 +233,6 @@ export const blogs: Blog[] = [
     date: "Website",
     title: "A barbershop and hair-services website with account-gated areas.",
     href: "https://unifreelancers.github.io/hairhustler/home.html",
-  },
-  {
-    image: "/assets/projects/meshack-performer-desktop-home.jpg",
-    button: "Visit Project",
-    name: "Meshack Omondi Otieno",
-    date: "Portfolio",
-    title: "A performing-artist portfolio presenting dance work, biography, and performances.",
-    href: "https://meshackprofessionalperformer.netlify.app/",
   },
 ];
 
