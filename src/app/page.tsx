@@ -182,55 +182,57 @@ export default function Home() {
       </div>
 
       {/* Hire Me */}
-      <div id="about" className="w-full flex flex-col lg:flex-row items-center lg:items-start justify-between px-6 lg:px-[71px] py-20 lg:py-[122px] bg-[#F2F4F7] rounded-[32px] lg:rounded-[50px] gap-12 lg:gap-[96px] scroll-mt-24">
-        <div className="relative w-full max-w-[500px] aspect-square group mx-auto lg:mx-0">
-          <Image
-            src={whyImage}
-            alt="Kelvin working at his desk"
-            fill
-            className="object-cover object-top z-10 transition-all duration-300 ease-in-out group-hover:translate-y-3"
-            priority
-          />
+      <div id="about" className="w-full flex flex-col items-center px-6 lg:px-[71px] py-20 lg:py-[122px] bg-[#F2F4F7] rounded-[32px] lg:rounded-[50px] gap-12 scroll-mt-24">
+        <div className="w-full flex flex-col lg:flex-row items-center lg:items-start justify-between gap-12 lg:gap-[96px]">
+          <div className="relative w-full max-w-[500px] aspect-square group mx-auto lg:mx-0">
+            <Image
+              src={whyImage}
+              alt="Kelvin working at his desk"
+              fill
+              className="object-cover object-top z-10 transition-all duration-300 ease-in-out group-hover:translate-y-3"
+              priority
+            />
 
-          <Image
-            src={whyImage}
-            alt=""
-            fill
-            className="object-cover object-top absolute -translate-y-[15px] transition-all duration-300 ease-in-out opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-110"
-          />
+            <Image
+              src={whyImage}
+              alt=""
+              fill
+              className="object-cover object-top absolute -translate-y-[15px] transition-all duration-300 ease-in-out opacity-0 scale-90 group-hover:opacity-100 group-hover:scale-110"
+            />
+          </div>
+
+          <div className="w-full max-w-xl flex flex-col items-start gap-8">
+            <div className="flex flex-wrap items-baseline text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.05] gap-x-2 gap-y-1">
+              <CustomeText title="Why" className="text-[#344054]" />
+              <CustomeText title="Hire me" className="text-[#FD853A]" />
+              <CustomeText title="?" className="text-[#344054]" />
+            </div>
+
+            <p className="text-[#98A2B3] text-base sm:text-lg lg:text-xl leading-relaxed max-w-md">
+              I&apos;m a Nairobi-based Full-Stack Developer, Graphic and Product Designer, Data Engineer, and AI Evaluator with over 4 years of professional experience and 200+ websites and digital projects delivered. I build scalable websites, web applications, and intelligent digital solutions that combine functionality, performance, and thoughtful design. My work spans frontend and backend development, database architecture, API integrations, UI/UX and visual design, and AI-powered workflows. I leverage modern development technologies and AI tools to turn ideas into practical, high-quality digital products. Beyond technology, I&apos;m the Founder and Team Lead of UNI Freelancers Africa, an initiative creating pathways from skills to opportunity through digital empowerment, practical training, and access to economic opportunities.
+            </p>
+
+            <a href="mailto:juma@unifreelancersafrica.org" className="w-full cursor-pointer sm:w-auto px-6 py-4 rounded-[20px] border border-[#151515] text-[#151515] font-semibold text-2xl sm:text-[28px] transition-all duration-300 hover:bg-[#151515] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#151515]">
+              Hire me
+            </a>
+          </div>
         </div>
 
-        <div className="w-full max-w-xl flex flex-col items-start gap-8">
-          <div className="flex flex-wrap items-baseline text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.05] gap-x-2 gap-y-1">
-            <CustomeText title="Why" className="text-[#344054]" />
-            <CustomeText title="Hire me" className="text-[#FD853A]" />
-            <CustomeText title="?" className="text-[#344054]" />
-          </div>
-
-          <p className="text-[#98A2B3] text-base sm:text-lg lg:text-xl leading-relaxed max-w-md">
-            I&apos;m a Nairobi-based Full-Stack Developer, Graphic and Product Designer, Data Engineer, and AI Evaluator with over 4 years of professional experience and 200+ websites and digital projects delivered. I build scalable websites, web applications, and intelligent digital solutions that combine functionality, performance, and thoughtful design. My work spans frontend and backend development, database architecture, API integrations, UI/UX and visual design, and AI-powered workflows. I leverage modern development technologies and AI tools to turn ideas into practical, high-quality digital products. Beyond technology, I&apos;m the Founder and Team Lead of UNI Freelancers Africa, an initiative creating pathways from skills to opportunity through digital empowerment, practical training, and access to economic opportunities.
-          </p>
-
-          <div className="w-full overflow-hidden rounded-2xl border border-[#D0D5DD] bg-[#171717]">
-            <h3 className="px-4 py-3 text-lg font-semibold text-white sm:px-5">
-              Highlight of the Year 2026
-            </h3>
-            <video
-              controls
-              preload="metadata"
-              playsInline
-              poster="/assets/videos/highlight-of-the-year-2026-poster.jpg"
-              className="aspect-video w-full bg-black"
-              aria-label="Highlight of the Year 2026 video"
-            >
-              <source src="/assets/videos/highlight-of-the-year-2026.mp4" type="video/mp4" />
-              Your browser does not support HTML video.
-            </video>
-          </div>
-
-          <a href="mailto:juma@unifreelancersafrica.org" className="w-full cursor-pointer sm:w-auto px-6 py-4 rounded-[20px] border border-[#151515] text-[#151515] font-semibold text-2xl sm:text-[28px] transition-all duration-300 hover:bg-[#151515] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#151515]">
-            Hire me
-          </a>
+        <div className="w-full overflow-hidden rounded-2xl border border-[#D0D5DD] bg-[#171717]">
+          <h3 className="px-4 py-3 text-lg font-semibold text-white sm:px-5">
+            Highlight of the Year 2026
+          </h3>
+          <video
+            controls
+            preload="metadata"
+            playsInline
+            poster="/assets/videos/highlight-of-the-year-2026-poster.jpg"
+            className="aspect-video w-full bg-black"
+            aria-label="Highlight of the Year 2026 video"
+          >
+            <source src="/assets/videos/highlight-of-the-year-2026.mp4" type="video/mp4" />
+            Your browser does not support HTML video.
+          </video>
         </div>
       </div>
 
