@@ -112,7 +112,7 @@ export default function Home() {
           <GenericSlider
             data={cardData}
             slidesPerView={3}
-            heightClass="h-[340px]"
+            heightClass="h-[540px] sm:h-[600px]"
             cardType="hover"
           />
         </div>
