@@ -3,7 +3,7 @@ import CustomeText from "@/components/ui/CustomeText";
 import DualToggleButtons from "@/components/ui/DualButtons";
 import Image from "next/image";
 import { Star } from "lucide-react";
-import { experiences, iconAndText, skills, reviews, buttons, portfolioData, blogs, cardData, aiEvaluationExperience } from '../data/data';
+import { experiences, iconAndText, skills, reviews, buttons, portfolioData, blogs, cardData } from '../data/data';
 import { GenericSlider } from "@/components/ui/GenericSlider";
 import OrangeButton from "@/components/ui/OrangeButton";
 import ArrowButton from "@/components/ui/ArrowButton";
@@ -211,43 +211,21 @@ export default function Home() {
             I&apos;m a Nairobi-based Full-Stack Developer, Graphic and Product Designer, Data Engineer, and AI Evaluator with over 4 years of professional experience and 200+ websites and digital projects delivered. I build scalable websites, web applications, and intelligent digital solutions that combine functionality, performance, and thoughtful design. My work spans frontend and backend development, database architecture, API integrations, UI/UX and visual design, and AI-powered workflows. I leverage modern development technologies and AI tools to turn ideas into practical, high-quality digital products. Beyond technology, I&apos;m the Founder and Team Lead of UNI Freelancers Africa, an initiative creating pathways from skills to opportunity through digital empowerment, practical training, and access to economic opportunities.
           </p>
 
-          <div className="max-w-md">
-            <p className="text-[#667085] text-base sm:text-lg leading-relaxed">
-              Alongside my full-stack development, I work as a Data Engineer, AI Evaluator, Professional AI Practitioner and Freelance IT Professional. My AI training and evaluation experience includes projects associated with:
-            </p>
-            <ul aria-label="AI training and evaluation project associations" className="mt-3 flex flex-wrap gap-2">
-              {aiEvaluationExperience.map((organization) => (
-                <li
-                  key={organization}
-                  className="rounded-full border border-[#D0D5DD] bg-white px-3 py-1 text-sm font-medium text-[#475467]"
-                >
-                  {organization}
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="flex flex-col sm:flex-row gap-8 w-full">
-            <div className="flex flex-col">
-              <CustomeText
-                title="200+"
-                className="text-[32px] sm:text-[36px] font-medium text-[#1D2939]"
-              />
-              <CustomeText
-                title="Websites Worked On"
-                className="text-lg text-[#667085]"
-              />
-            </div>
-            <div className="flex flex-col">
-              <CustomeText
-                title="4+"
-                className="text-[32px] sm:text-[36px] font-medium text-[#1D2939]"
-              />
-              <CustomeText
-                title="Years in Web Development"
-                className="text-lg text-[#667085]"
-              />
-            </div>
+          <div className="w-full overflow-hidden rounded-2xl border border-[#D0D5DD] bg-[#171717]">
+            <h3 className="px-4 py-3 text-lg font-semibold text-white sm:px-5">
+              Highlight of the Year 2026
+            </h3>
+            <video
+              controls
+              preload="metadata"
+              playsInline
+              poster="/assets/videos/highlight-of-the-year-2026-poster.jpg"
+              className="aspect-video w-full bg-black"
+              aria-label="Highlight of the Year 2026 video"
+            >
+              <source src="/assets/videos/highlight-of-the-year-2026.mp4" type="video/mp4" />
+              Your browser does not support HTML video.
+            </video>
           </div>
 
           <a href="mailto:juma@unifreelancersafrica.org" className="w-full cursor-pointer sm:w-auto px-6 py-4 rounded-[20px] border border-[#151515] text-[#151515] font-semibold text-2xl sm:text-[28px] transition-all duration-300 hover:bg-[#151515] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#151515]">
