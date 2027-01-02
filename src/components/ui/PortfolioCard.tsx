@@ -54,7 +54,12 @@ const PortfolioCard: React.FC<PortfolioCardProps> = ({ image, title, href, desc,
         {/* Top-right Button */}
         <div className="flex justify-end p-2 md:p-4">
           {href ? (
-            <Link href={href} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${title}`}>
+            <Link
+              href={href}
+              target={href.startsWith('/') ? undefined : '_blank'}
+              rel={href.startsWith('/') ? undefined : 'noopener noreferrer'}
+              aria-label={href.startsWith('/') ? `View ${title} images` : `Visit ${title}`}
+            >
               {arrowButton}
             </Link>
           ) : (

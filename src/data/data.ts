@@ -23,6 +23,7 @@ export interface Blog {
 }
 
 export interface PortfolioItem {
+  id?: string;
   image: string;
   title: string;
   href?: string;
@@ -36,6 +37,7 @@ export interface ProjectScreenshot {
 }
 
 export interface PortfolioProject {
+  id?: string;
   title: string;
   image: string;
   description: string;
@@ -79,7 +81,7 @@ export const experiences: Experience[] = [
   },
   {
     company: "Freelance Web Development",
-    duration: "4+ years",
+    duration: "5+ years",
     role: "Full-Stack Web Developer",
     desc: "Building business websites and database-driven applications, with frontend and backend development, API and payment integrations, maintenance, hosting, and deployment.",
     dotColor: "bg-[#1D2939]",
@@ -104,7 +106,7 @@ export const buttons: string[] = [
 export const iconAndText: IconAndText[] = [
   {
     icon: Star,
-    name: "4+ Years in Web Development",
+    name: "5+ Years in Web Development",
   },
   {
     icon: Award,
@@ -399,10 +401,12 @@ export const selectedProjects: PortfolioProject[] = [
     ],
   },
   {
+    id: "graphic-design",
     title: "Graphic Design",
     image: "/assets/projects/portfolio/graphic-design/01.webp",
     description: "A selection of social media graphics, promotional flyers, and visual design work.",
     categories: ["Graphic Design"],
+    href: "/portfolio#graphic-design",
     screenshots: [
       { src: "/assets/projects/portfolio/graphic-design/01.webp", alt: "Website development service Instagram graphic" },
       { src: "/assets/projects/portfolio/graphic-design/02.webp", alt: "Pool Up to the Jungle event flyer" },
@@ -413,6 +417,34 @@ export const selectedProjects: PortfolioProject[] = [
       { src: "/assets/projects/portfolio/graphic-design/07.webp", alt: "Squash Dance Crew event flyer" },
       { src: "/assets/projects/portfolio/graphic-design/08.webp", alt: "Website development services promotional graphic" },
       { src: "/assets/projects/portfolio/graphic-design/09.webp", alt: "Website development Facebook graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/10.webp", alt: "UNI Freelancers Africa annual meeting invitation" },
+      { src: "/assets/projects/portfolio/graphic-design/11.webp", alt: "Graphic designer resume" },
+      { src: "/assets/projects/portfolio/graphic-design/12.webp", alt: "Baby shower invitation" },
+      { src: "/assets/projects/portfolio/graphic-design/13.webp", alt: "Disability awareness illustration" },
+      { src: "/assets/projects/portfolio/graphic-design/14.webp", alt: "Climate change impact presentation" },
+      { src: "/assets/projects/portfolio/graphic-design/15.png", alt: "Happy Easter social media graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/16.png", alt: "Live webinar Instagram post" },
+      { src: "/assets/projects/portfolio/graphic-design/17.png", alt: "ChezaCheza All Stars Auditions 2026 social media graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/18.png", alt: "Nicholas Otieno biography design" },
+      { src: "/assets/projects/portfolio/graphic-design/19.png", alt: "Happy New Month social media graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/20.png", alt: "Motivational quote poster" },
+      { src: "/assets/projects/portfolio/graphic-design/21.png", alt: "Infinite Learning promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/22.png", alt: "Success and exam motivation graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/23.png", alt: "Zero-waste campaign graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/24.png", alt: "Merry Christmas and Happy New Year social media graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/25.png", alt: "Personal care promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/26.png", alt: "Meshack Omondi biography design" },
+      { src: "/assets/projects/portfolio/graphic-design/27.png", alt: "Pamuhuri Day celebration graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/28.png", alt: "Unitech Accessories promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/29.png", alt: "Hair Hustler Studio promotional poster" },
+      { src: "/assets/projects/portfolio/graphic-design/30.png", alt: "Internet access promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/31.png", alt: "Online entrepreneur promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/32.png", alt: "Barber shop promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/33.png", alt: "Chuka University workshop poster" },
+      { src: "/assets/projects/portfolio/graphic-design/34.png", alt: "Student representative election campaign poster" },
+      { src: "/assets/projects/portfolio/graphic-design/35.png", alt: "VPN promotional graphic" },
+      { src: "/assets/projects/portfolio/graphic-design/36.png", alt: "UNI Freelancers Africa digital literacy training invitation" },
+      { src: "/assets/projects/portfolio/graphic-design/37.png", alt: "Vincent Ochieng biography design" },
     ],
   },
   {
@@ -428,6 +460,7 @@ export const selectedProjects: PortfolioProject[] = [
 ];
 
 export const portfolioData: PortfolioItem[] = selectedProjects.map((project) => ({
+  id: project.id,
   image: project.image,
   title: project.title,
   href: project.href,

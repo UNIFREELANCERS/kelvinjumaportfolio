@@ -104,6 +104,7 @@ export default function PortfolioShowcase({ projects }: PortfolioShowcaseProps) 
         {projects.map((project, projectIndex) => (
           <article
             key={project.title}
+            id={project.id}
             className="flex min-w-0 flex-col overflow-hidden rounded-3xl border border-[#E4E7EC] bg-white shadow-sm transition-shadow hover:shadow-xl"
           >
             <button

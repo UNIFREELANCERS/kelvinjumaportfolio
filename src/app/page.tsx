@@ -83,7 +83,7 @@ export default function Home() {
             ))}
           </div>
           <h1 className="text-[32px] font-bold text-[#171717] leading-none whitespace-nowrap">
-            4+ Years
+            5+ Years
           </h1>
           <p className="text-sm text-[#171717]">Experience</p>
         </div>
@@ -209,7 +209,7 @@ export default function Home() {
             </div>
 
             <p className="text-[#98A2B3] text-base sm:text-lg lg:text-xl leading-relaxed max-w-md">
-              I&apos;m a Nairobi-based Full-Stack Developer, Graphic and Product Designer, Data Engineer, and AI Evaluator with over 4 years of professional experience and 200+ websites and digital projects delivered. I build scalable websites, web applications, and intelligent digital solutions that combine functionality, performance, and thoughtful design. My work spans frontend and backend development, database architecture, API integrations, UI/UX and visual design, and AI-powered workflows. I leverage modern development technologies and AI tools to turn ideas into practical, high-quality digital products. Beyond technology, I&apos;m the Founder and Team Lead of UNI Freelancers Africa, an initiative creating pathways from skills to opportunity through digital empowerment, practical training, and access to economic opportunities.
+              I&apos;m a Nairobi-based Full-Stack Developer, Graphic and Product Designer, Data Engineer, and AI Evaluator with over 5 years of professional experience and 200+ websites and digital projects delivered. I build scalable websites, web applications, and intelligent digital solutions that combine functionality, performance, and thoughtful design. My work spans frontend and backend development, database architecture, API integrations, UI/UX and visual design, and AI-powered workflows. I leverage modern development technologies and AI tools to turn ideas into practical, high-quality digital products. Beyond technology, I&apos;m the Founder and Team Lead of UNI Freelancers Africa, an initiative creating pathways from skills to opportunity through digital empowerment, practical training, and access to economic opportunities.
             </p>
 
             <a href="mailto:juma@unifreelancersafrica.org" className="w-full cursor-pointer sm:w-auto px-6 py-4 rounded-[20px] border border-[#151515] text-[#151515] font-semibold text-2xl sm:text-[28px] transition-all duration-300 hover:bg-[#151515] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#151515]">
