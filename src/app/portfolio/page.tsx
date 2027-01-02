@@ -2,7 +2,9 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowLeft } from 'lucide-react';
 import PortfolioShowcase from '@/components/ui/PortfolioShowcase';
+import GraphicDesignGallery from '@/components/ui/GraphicDesignGallery';
 import { selectedProjects } from '@/data/data';
+import { graphicDesignAssets } from '@/data/graphicDesign';
 
 export const metadata: Metadata = {
   title: 'Portfolio | Kelvin Oluoch Juma',
@@ -29,13 +31,14 @@ export default function PortfolioPage() {
               Projects &amp; Portfolio
             </h1>
             <p className="mt-4 text-base leading-relaxed text-[#667085] sm:text-lg">
-              Explore my websites, web applications, community platforms, and graphic design work.
-              Open each project to browse its screenshots or visit the live site.
+              Explore my websites, web applications, and community platforms, then browse every
+              graphic-design image and PDF in the gallery below.
             </p>
           </div>
         </header>
 
         <PortfolioShowcase projects={selectedProjects} />
+        <GraphicDesignGallery assets={graphicDesignAssets} />
       </div>
     </main>
   );
